@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AROCONNECT AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d19;color:white;font-family:Arial,sans-serif}
+header{padding:22px;background:#111b2d;color:#e6ad45;font-size:23px;font-weight:bold}
+main{max-width:700px;margin:auto;padding:25px 18px}
+h1{font-size:36px}
+.gold{color:#e6ad45}
+p{color:#bdc7d8;line-height:1.6}
+.panel{background:#142137;padding:22px;border-radius:16px;margin-top:25px}
+label{display:block;margin:18px 0 8px}
+select,textarea,input{width:100%;padding:13px;border-radius:8px;border:1px solid #45546c;background:#091323;color:white}
+textarea{height:120px}
+button{width:100%;padding:15px;margin-top:20px;border:0;border-radius:8px;background:#e6ad45;color:#111;font-weight:bold}
+.tool{padding:15px;background:#142137;margin:10px 0;border-radius:10px}
+footer{text-align:center;padding:30px;color:#999}
+</style>
+</head>
+<body>
+<header>ARO<span style="color:white">CONNECT</span> AI</header>
+<main>
+<p class="gold">WELCOME TO YOUR AI STUDIO</p>
+<h1>Create Videos.<br><span class="gold">Bring Ideas to Life.</span></h1>
+<p>Turn your imagination into amazing videos with AROCONNECT AI.</p>
+<div class="panel">
+<h2>🎬 Create Your AI Video</h2>
+<label>Choose creation mode</label>
+<select id="mode">
+<option>Text to Video</option>
+<option>Image to Video</option>
+<option>Talking Photo</option>
+<option>AI Music Video</option>
+</select>
+<label>Describe your video</label>
+<textarea id="prompt" placeholder="Describe the video you want to create..."></textarea>
+<label>Upload your photo</label>
+<input type="file" accept="image/*">
+<button onclick="createVideo()">GENERATE VIDEO</button>
+<p id="status">Your creative journey starts here.</p>
+</div>
+<h2>Explore AI Tools</h2>
+<div class="tool">🎥 Text to Video</div>
+<div class="tool">🖼️ Photo Animation</div>
+<div class="tool">🎙️ Talking Photos</div>
+<div class="tool">🎵 AI Music Videos</div>
+</main>
+<footer>© 2026 AROCONNECT AI STUDIO</footer>
+<script>
+function createVideo(){
+let p=document.getElementById("prompt").value.trim();
+document.getElementById("status").innerText=p?
+"Website ready for AI engine integration. Video generation is not connected yet.":
+"Please describe your video first.";
+}
+</script>
+</body>
+</html>
